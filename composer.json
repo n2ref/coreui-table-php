@@ -1,11 +1,13 @@
 {
   "name": "n2ref/coreui-table",
-  "type": "framework",
-  "description": "PHP framework for web applications",
+  "type": "library",
+  "description": "PHP adapters and data helpers for CoreUI Table",
   "keywords": [
-    "framework",
     "coreui",
-    "table"
+    "table",
+    "mysql",
+    "postgres",
+    "pagination"
   ],
   "homepage": "https://github.com/n2ref/coreui-table",
   "license": "GPL-3.0-or-later",
@@ -20,10 +22,20 @@
   "require": {
     "php": ">=8.2.0"
   },
+  "require-dev": {
+    "phpunit/phpunit": "^10.5 || ^11.0"
+  },
   "autoload": {
     "psr-4": {
-      "CoreUI\\": "src/",
-      "CoreUI\\Table\\": "src/Table/"
+      "CoreUI\\Table\\": "Table/"
     }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "CoreUI\\Test\\": "Test/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit"
   }
 }
